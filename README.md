@@ -54,3 +54,35 @@ Thasala Hospital
 <hr>
 
 """,unsafe_allow_html=True)
+# -------------------------
+# Sidebar
+# -------------------------
+
+with st.sidebar:
+
+    st.image(
+        "https://img.icons8.com/color/96/hospital.png",
+        width=90
+    )
+
+    st.title("NICU")
+
+    page = st.radio(
+
+        "เมนู",
+
+        [
+
+            "🏠 Dashboard",
+
+            "📊 Productivity",
+
+            "👶 Quality",
+
+            "📈 Trend",
+
+            "📋 Reports"
+
+        ]
+
+    )
