@@ -86,14 +86,118 @@ with st.sidebar:
         ]
 
     )
-st.markdown("## KPI Summary")
+st.markdown("""
 
-col1,col2,col3,col4=st.columns(4)
+<style>
 
-col1.metric("KPI ทั้งหมด","10")
+.card{
 
-col2.metric("ผ่าน","8")
+background:white;
 
-col3.metric("เฝ้าระวัง","1")
+padding:25px;
 
-col4.metric("ไม่ผ่าน","1")
+border-radius:18px;
+
+box-shadow:0px 3px 10px rgba(0,0,0,0.08);
+
+text-align:center;
+
+margin-bottom:10px;
+
+}
+
+.number{
+
+font-size:38px;
+
+font-weight:bold;
+
+color:#1565C0;
+
+}
+
+.label{
+
+font-size:18px;
+
+color:gray;
+
+}
+
+</style>
+
+""",unsafe_allow_html=True)
+
+c1,c2,c3,c4=st.columns(4)
+
+with c1:
+
+    st.markdown("""
+
+    <div class="card">
+
+    <div class="number">10</div>
+
+    <div class="label">
+
+    KPI ทั้งหมด
+
+    </div>
+
+    </div>
+
+    """,unsafe_allow_html=True)
+
+with c2:
+
+    st.markdown("""
+
+    <div class="card">
+
+    <div class="number" style="color:green;">8</div>
+
+    <div class="label">
+
+    ผ่าน
+
+    </div>
+
+    </div>
+
+    """,unsafe_allow_html=True)
+
+with c3:
+
+    st.markdown("""
+
+    <div class="card">
+
+    <div class="number" style="color:orange;">1</div>
+
+    <div class="label">
+
+    เฝ้าระวัง
+
+    </div>
+
+    </div>
+
+    """,unsafe_allow_html=True)
+
+with c4:
+
+    st.markdown("""
+
+    <div class="card">
+
+    <div class="number" style="color:red;">1</div>
+
+    <div class="label">
+
+    ไม่ผ่าน
+
+    </div>
+
+    </div>
+
+    """,unsafe_allow_html=True)
