@@ -86,3 +86,14 @@ with st.sidebar:
         ]
 
     )
+st.markdown("## KPI Summary")
+
+col1,col2,col3,col4=st.columns(4)
+
+col1.metric("KPI ทั้งหมด","10")
+
+col2.metric("ผ่าน","8")
+
+col3.metric("เฝ้าระวัง","1")
+
+col4.metric("ไม่ผ่าน","1")
